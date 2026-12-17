@@ -1,17 +1,16 @@
 <!--
   Notes (safe to delete). Widgets checked 2026-12-17:
-  - GitHub Stats now leads with a profile summary card. It replaces the old stats card, which showed a "C" rank
-    and zeros for stars, PRs, and issues.
-  - Top languages leaves out HTML, CSS, C, C++, and Assembly to match your AI/ML focus.
-  - Trophies shows only the ones you have earned, so the "?" placeholders are gone.
-  - The visitor counter uses komarev.com because visitcount.itsvg.in has shut down.
+  - The wave banner is now a flat one in the same colors as the stats cards.
+  - GitHub Stats is an aligned grid: a full-width summary above two equal cards. To make the sizes match, the
+    languages card now comes from github-profile-summary-cards and ranks languages by number of repos.
+  - Trophies fits on one row because the lowest-ranked one (Followers, C) is filtered out.
 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1A1B27,50:3B4F8F,100:70A5FD&section=header&text=Muhammad%20Zohaib&fontSize=46&fontColor=FFFFFF&fontAlignY=38" alt="Muhammad Zohaib" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=170&color=0:1A1B27,100:2F3B66&text=Muhammad%20Zohaib&fontSize=46&fontColor=FFFFFF&fontAlignY=42&desc=AI%2FML%20and%20Data%20Science%20Engineer%20%20%7C%20%20AI%20Full%20Stack%20Engineer&descSize=18&descAlignY=68" alt="Muhammad Zohaib, AI/ML and Data Science Engineer, AI Full Stack Engineer" />
 
-### AI/ML & Data Science Engineer | AI Full Stack Engineer
+<br/><br/>
 
 Designing, evaluating, and deploying machine learning, NLP, and LLM solutions, from raw data to working application.
 
@@ -123,12 +122,10 @@ To discuss an opportunity, connect on [LinkedIn](https://www.linkedin.com/in/muh
 
 <div align="center">
 
-<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zubii07&theme=tokyonight" alt="GitHub profile summary and contributions over the last year" />
-
+<img width="97.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zubii07&theme=tokyonight" alt="GitHub profile summary and contributions over the last year" />
 <br/>
-
-<img height="165" src="https://streak-stats.demolab.com/?user=Zubii07&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zubii07&theme=tokyonight&hide_border=true&layout=compact&langs_count=4&hide=html,css,c,c%2B%2B,assembly" alt="Top languages" />
+<img width="48.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Zubii07&theme=tokyonight&exclude=html,css,c,c%2B%2B,assembly" alt="Top languages by repository" />
+<img width="48.5%" src="https://streak-stats.demolab.com/?user=Zubii07&theme=tokyonight&hide_border=true&card_width=495&card_height=291" alt="GitHub contribution streak" />
 
 </div>
 
@@ -136,7 +133,7 @@ To discuss an opportunity, connect on [LinkedIn](https://www.linkedin.com/in/muh
 
 <div align="center">
 
-<img src="https://github-trophies.vercel.app/?username=Zubii07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="GitHub trophies" />
+<img src="https://github-trophies.vercel.app/?username=Zubii07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&rank=SECRET,SSS,SS,S,AAA,AA,A,B" alt="GitHub trophies" />
 
 </div>
 
