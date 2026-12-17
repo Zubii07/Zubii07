@@ -2,11 +2,11 @@
 
 # Muhammad Zohaib
 
-### AI/ML & Data Science Engineer | AI Full Stack Engineer
+### AI/ML Engineer | AI Full Stack Engineer
 
 Designing, evaluating, and deploying machine learning, NLP, and LLM solutions, from raw data to working application.
 
-<a href="https://personal-portfolio-seven-neon-61.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=vercel&logoColor=70A5FD" alt="Portfolio" /></a>
+
 <a href="https://www.linkedin.com/in/muhammad-zohaib-2786b8265/"><img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzcwQTVGRCI%2BPHBhdGggZD0iTTIgOGg0djE0SDJ6TTQgMmEyLjMgMi4zIDAgMSAxIDAgNC42QTIuMyAyLjMgMCAwIDEgNCAyek05IDhoNHYyYy43LTEuMzAwIDIuMjAwLTIuMzAwIDQuMjAwLTIuMzAwIDQgMCA0LjgwMCAyLjYwMCA0LjgwMCA2VjIyaC00di03LjMwMGMwLTEuNzAwIDAtMy42MDAtMi4zMDAtMy42MDBTMTMgMTIuODAwIDEzIDE0LjYwMFYyMkg5eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
 <a href="mailto:zohaibrasheed983@gmail.com"><img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=70A5FD" alt="Email" /></a>
 
@@ -16,7 +16,7 @@ Designing, evaluating, and deploying machine learning, NLP, and LLM solutions, f
 
 ## About
 
-AI/ML engineer with about two years of hands-on experience across machine learning, deep learning, and natural language processing. My full stack background allows me to take a model beyond the notebook and deliver it as a complete application.
+AI/ML engineer with about 1 years of hands-on experience across machine learning, deep learning, and natural language processing. My full stack background allows me to take a model beyond the notebook and deliver it as a complete application.
 
 - **Expertise:** predictive modeling, NLP, retrieval-augmented generation, and LLM-powered applications.
 - **Approach:** establish a baseline, evaluate against clear metrics, and iterate before deployment.
@@ -41,9 +41,8 @@ AI/ML engineer with about two years of hands-on experience across machine learni
 
 | Role | Organization | Period |
 | :--- | :--- | :--- |
+| **AI/ML Intern:** agentic AI features, TensorFlow and PyTorch workflows | Netsol | Sep 2026 – Nov 2026 |
 | **Freelance AI Developer:** AI applications, chatbots, and agentic systems for clients | Self-employed | Feb 2025 – Present |
-| **AI/ML Engineer Intern:** agentic AI features, TensorFlow and PyTorch workflows | Sygnls | May 2025 – Aug 2025 |
-| **Web Developer:** company websites, performance, and user experience | Smart World | Sept 2024 – Jan 2025 |
 
 ---
 
